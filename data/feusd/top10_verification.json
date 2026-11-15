@@ -1,0 +1,2090 @@
+[
+ {
+  "episode_id": 175,
+  "peak_block": 46063403,
+  "start_block": 46063403,
+  "peak_profit_usd": 67.01191789552803,
+  "exact_X": 1923.7796671876995,
+  "exactin": {
+   "HS_USDT0": {
+    "spend": 1210.015215,
+    "alloc_feusd": 1280.0,
+    "exactin_feusd": 1280.0000002819502
+   },
+   "PX_USDT0": {
+    "spend": 641.81568,
+    "alloc_feusd": 643.7796671876995,
+    "exactin_feusd": 643.7796677248061
+   }
+  },
+  "X_exactin": 1923.7796680067563,
+  "rate_exact": 0.005239261307005447,
+  "rate_at_Xr": 0.005239261307087985,
+  "rev": 1918.868799,
+  "rev_direct": 1917.989418,
+  "neighbours": [
+   {
+    "block": 46063404,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x1f07501f21290933232d6394476b2b6932a0cdf9049e2006a1d2727dc137e50f",
+    "feusd_out": 597.3735649143996,
+    "quote_in": 546.406229,
+    "real_px": 0.9146809652989869,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 597.3735649143996,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 46063404,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xe73aadd57987bcf451740a6d783bcb6fe02fefbc12429027defc24f55eeea153",
+    "feusd_out": 508.58634785908555,
+    "quote_in": 491.587778,
+    "real_px": 0.9665768262741584,
+    "first_in_block": "False"
+   },
+   {
+    "block": 46063404,
+    "pool": "0x44a59f78",
+    "txhash": "0x80d0ab780ee6cded835a72ed8af2ba75065a7c0997ab72bbe7088f7dc8730316",
+    "feusd_out": 22.022981880649176,
+    "quote_in": 21.907328,
+    "real_px": 0.9947484913134856,
+    "first_in_block": "False"
+   },
+   {
+    "block": 46063405,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xad93e359224448adbbc0890b3601a478df2924bede070c76f5ffd4b1d5e78885",
+    "feusd_out": 184.34834021165656,
+    "quote_in": 182.239042,
+    "real_px": 0.988558084063926,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 184.34834021165656,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 46063405,
+    "pool": "0x44a59f78",
+    "txhash": "0x24e79297faa7ed8db7851755341c1ca307cbda25c48cbdc93d9b232b71e46196",
+    "feusd_out": 1172.1975775851308,
+    "quote_in": 1167.566509,
+    "real_px": 0.9960492423174331,
+    "first_in_block": "False"
+   },
+   {
+    "block": 46063405,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x2cd8de3e6bd59cf02d1c3b0ff91c5477d7ae8b57e8b94ec481966adc09a0c909",
+    "feusd_out": 236.35260898493513,
+    "quote_in": 234.903504,
+    "real_px": 0.9938688851747455,
+    "first_in_block": "False"
+   },
+   {
+    "block": 46063406,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x727f2c45fe40ff0e452c2fac9511428b361d9c88e14fa3f3e67bd053f1a692ac",
+    "feusd_out": 26.519896626876818,
+    "quote_in": 26.414665,
+    "real_px": 0.9960319744696828,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 26.519896626876818,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 46063407,
+    "pool": "0x44a59f78",
+    "txhash": "0xf63442759c4cf90e0d082f3669d3f1c9fd8d442942c56e24665e9c78debaf2f6",
+    "feusd_out": 1737.8529328694447,
+    "quote_in": 1734.045429,
+    "real_px": 0.9978090759019764,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 1737.8529328694447,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 46063407,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xfcf0d4cc5093fa97ebc29dae871b26d0150db899876bab2c8b01c8951ecfe9d6",
+    "feusd_out": 73.27968144596129,
+    "quote_in": 73.009574,
+    "real_px": 0.9963140199216003,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 73.27968159962806,
+    "quote_vs_real_bps": 2.0969901370904154e-05
+   },
+   {
+    "block": 46063408,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xb5c627fd50c36ede11596f97c7d8d4239184aa165b3d3fc62416ca0374d7075d",
+    "feusd_out": 209.8641736698531,
+    "quote_in": 209.25826,
+    "real_px": 0.9971128294112445,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 209.8641736698531,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 46063408,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xaecfe53e94fca7b58ab495eabebc77273c6d2b5a086708dc43a8b1cd4716286f",
+    "feusd_out": 104.40282311905577,
+    "quote_in": 104.19676,
+    "real_px": 0.9980262687071135,
+    "first_in_block": "False"
+   },
+   {
+    "block": 46063415,
+    "pool": "0x44a59f78",
+    "txhash": "0xfca9dd6e2303169f1c4eafc4313eb8670b8dc09f073d4483bcc47e157d6d37c1",
+    "feusd_out": 562.6501423309876,
+    "quote_in": 561.939754,
+    "real_px": 0.9987374244178726,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 562.6501423309876,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 46063416,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x4bed5578c66388382f1c2ac50feb6758f3945f02e27620806113f0f5bf88c05b",
+    "feusd_out": 97.32534867167566,
+    "quote_in": 97.180139,
+    "real_px": 0.9985079974163203,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 97.32534867167566,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 46063417,
+    "pool": "0x44a59f78",
+    "txhash": "0x94f742ae5a8eefbac3f6b2c9bb2f6782507a649cda8e37ddb7b5146eed319477",
+    "feusd_out": 50.09575174152983,
+    "quote_in": 50.039084,
+    "real_px": 0.9988688114349056,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 50.09575174152983,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 46063418,
+    "pool": "0x44a59f78",
+    "txhash": "0x9752d114568a8277a2ee89ffe4464b93a9cdcc8c802f1137726f3715aa49f946",
+    "feusd_out": 243.37756861779025,
+    "quote_in": 243.154702,
+    "real_px": 0.99908427625826,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 243.37756861779025,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 46063418,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xbe4f9adfae02dea9dfadbc1f3c2145e776b62240c72ef25b037a14917c05d04f",
+    "feusd_out": 33.80961508588207,
+    "quote_in": 33.772813,
+    "real_px": 0.9989114905393454,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 33.80961508588207,
+    "quote_vs_real_bps": 0.0
+   }
+  ],
+  "redemptions": []
+ },
+ {
+  "episode_id": 54,
+  "peak_block": 44988314,
+  "start_block": 44988275,
+  "peak_profit_usd": 33.63275170108229,
+  "exact_X": 1313.0180378728783,
+  "exactin": {
+   "PX_USDT0": {
+    "spend": 1236.164216,
+    "alloc_feusd": 1280.0,
+    "exactin_feusd": 1280.0000008641084
+   },
+   "HS_USDT0": {
+    "spend": 32.710599,
+    "alloc_feusd": 33.01803787287827,
+    "exactin_feusd": 33.018038391095224
+   }
+  },
+  "X_exactin": 1313.0180392552036,
+  "rate_exact": 0.009218880436974042,
+  "rate_at_Xr": 0.009218880437108624,
+  "rev": 1302.552655,
+  "rev_direct": 1302.835759,
+  "neighbours": [
+   {
+    "block": 44988310,
+    "pool": "0x44a59f78",
+    "txhash": "0xb8ed5f860506a1c03af5dfc7bdd38ff4233d0ffa85220090b5229b9d10a94240",
+    "feusd_out": 289.15271987568934,
+    "quote_in": 286.453866,
+    "real_px": 0.9906663375781157,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 289.15271987568934,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44988311,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xaab0ef56005311b05f1bbeae072843755542370c8ef2bc4aea2d81f0b12722f3",
+    "feusd_out": 79.15938905188447,
+    "quote_in": 78.372514,
+    "real_px": 0.9900596118627353,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 79.15938905188447,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44988315,
+    "pool": "0x44a59f78",
+    "txhash": "0x172849f59128001176c3f2e094786a0057b380756d2fc8611763548777a8cebe",
+    "feusd_out": 363.4896707008586,
+    "quote_in": 330.852261,
+    "real_px": 0.9102109019001031,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 363.4896707008586,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44988315,
+    "pool": "0x44a59f78",
+    "txhash": "0x6a59e64a70988f3acc1bb4c585fb792a28ff5f316e83eb8f619bc90f42dd6bd9",
+    "feusd_out": 124.17074083272841,
+    "quote_in": 121.755305,
+    "real_px": 0.9805474637863177,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44988315,
+    "pool": "0x44a59f78",
+    "txhash": "0x0137f660f3f6132371a2f6150552cc287641a4c295c6ab63127cf7728c14cbc1",
+    "feusd_out": 118.58706049726317,
+    "quote_in": 116.737424,
+    "real_px": 0.9844027123236953,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44988316,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xb91a2374ea3d97ff221f609989fb6376b7b49d3800372ff0cea403ed4e7caae7",
+    "feusd_out": 66.11149760174652,
+    "quote_in": 64.340609,
+    "real_px": 0.9732136063167969,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 66.11149760174652,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44988316,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x010e30afaa4daa8955ce45466559ad51abec33efc48f08955954e6b74fedf7f4",
+    "feusd_out": 34.12501177792221,
+    "quote_in": 33.361611,
+    "real_px": 0.977629288954089,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44988316,
+    "pool": "0x44a59f78",
+    "txhash": "0x24d2d85af7c5fcd604a89a8e59ee9f1495c6818c2129fac852593f37d9048a79",
+    "feusd_out": 11.222501954631054,
+    "quote_in": 11.059448,
+    "real_px": 0.985470801850583,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 11.222501954631054,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44988316,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x3b5881d527c1740ea14718e5de13527844aca70288ea9dbe6b5a3d6ad14ef5eb",
+    "feusd_out": 15.701248599358266,
+    "quote_in": 15.384465,
+    "real_px": 0.9798243052230118,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44988316,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x54e68352dfa6249954e7643f037213d23438e56e7096a818c456c633338dc8f5",
+    "feusd_out": 163.10871599488087,
+    "quote_in": 160.472693,
+    "real_px": 0.9838388587709586,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44988317,
+    "pool": "0x44a59f78",
+    "txhash": "0xb5b420677fba10ff86a2aa0d425394b5e25458292b6e48306796bc28dd9f2fc0",
+    "feusd_out": 46.64135951672937,
+    "quote_in": 45.856809,
+    "real_px": 0.9831790812948329,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 46.64135951672937,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44988317,
+    "pool": "0x44a59f78",
+    "txhash": "0xf95702dffc6c966aeda8d6ff86daa4ea66b1622c253d72761e9c5f8e2fd3e2f8",
+    "feusd_out": 25.223486818482247,
+    "quote_in": 24.815969,
+    "real_px": 0.9838437159217954,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44988318,
+    "pool": "0x44a59f78",
+    "txhash": "0xcafe6e2ada08ac2602366d178ca665cdf2741b580e5d96be76fe553350a902cb",
+    "feusd_out": 228.39355838716264,
+    "quote_in": 225.181431,
+    "real_px": 0.985935998327424,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 228.39355838716264,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44988319,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x77229fc6e83144e54ff743bb47297cb29a46340839460ee4d7253b1c26f921b5",
+    "feusd_out": 57.57747631657775,
+    "quote_in": 56.740305,
+    "real_px": 0.9854600901231805,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 57.57747631657775,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44988320,
+    "pool": "0x44a59f78",
+    "txhash": "0xf3b779f5b316a350057258d2bd8597c4af2ca8744a4457ae7f421fcc040449ee",
+    "feusd_out": 40.01957755145349,
+    "quote_in": 39.498119,
+    "real_px": 0.9869699136433152,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44988327,
+    "pool": "0x44a59f78",
+    "txhash": "0x2bc0243e955a7a46ec388d2b15f95d245f1aa845e9ec83af23b9c2f7b86acfd2",
+    "feusd_out": 452.29743067660456,
+    "quote_in": 447.584165,
+    "real_px": 0.9895792782427398,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44988328,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x961d0bbedf6b63752bf6e6c6c5a2e54cf06fdee1a570c6e298f054962ef9d801",
+    "feusd_out": 32.188468911253736,
+    "quote_in": 31.780754,
+    "real_px": 0.9873335102586632,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 32.188468911253736,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44988329,
+    "pool": "0x44a59f78",
+    "txhash": "0x678be40d16028dbee3cd7287ae23267e6d485407f22c3fbaa015c8d33007b039",
+    "feusd_out": 22.804227806328377,
+    "quote_in": 22.529288,
+    "real_px": 0.9879434722077246,
+    "first_in_block": "False"
+   }
+  ],
+  "redemptions": [
+   {
+    "txhash": "0x2bc0243e955a7a46ec388d2b15f95d245f1aa845e9ec83af23b9c2f7b86acfd2",
+    "block": 44988327,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 452.2974306766046,
+    "atomic": true,
+    "pnl_flow_usd": 0.860713534355341
+   },
+   {
+    "txhash": "0x464c234497f437e9688b95e8ddfd3f18fff46921f0e42b4f676964b9bf556097",
+    "block": 44988334,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 289.34331044807135,
+    "atomic": true,
+    "pnl_flow_usd": 0.3574082934262096
+   },
+   {
+    "txhash": "0x58bdf5d62bd79fb7f35fa72174befd83ffdc548f64888f2f6aea45f477e19c90",
+    "block": 44988373,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 103.75968971467032,
+    "atomic": true,
+    "pnl_flow_usd": 0.049068047697107195
+   },
+   {
+    "txhash": "0x76398b81fb7da6feb9b595650d2bf17444ffbb9ee505821931d0cb426663a453",
+    "block": 44988414,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 173.06744815656526,
+    "atomic": true,
+    "pnl_flow_usd": 0.1326255263666983
+   },
+   {
+    "txhash": "0xb8ed5f860506a1c03af5dfc7bdd38ff4233d0ffa85220090b5229b9d10a94240",
+    "block": 44988310,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 289.1527198756893,
+    "atomic": true,
+    "pnl_flow_usd": 0.4224233066693739
+   },
+   {
+    "txhash": "0xe1e9e4f9946ba363e11125e851130b8d1d5b78316a464728003a265f32c82322",
+    "block": 44988367,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 230.64912075018873,
+    "atomic": true,
+    "pnl_flow_usd": 0.21742514776293478
+   },
+   {
+    "txhash": "0xeeb69e7446b337ea752c258b019c5a7b19a5ab1f0cd3d29853aaaf6f242fb1cc",
+    "block": 44988420,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 138.43162845661334,
+    "atomic": true,
+    "pnl_flow_usd": 0.0702742537210765
+   }
+  ]
+ },
+ {
+  "episode_id": 52,
+  "peak_block": 44985459,
+  "start_block": 44985240,
+  "peak_profit_usd": 29.334944787623268,
+  "exact_X": 2541.581636271362,
+  "exactin": {
+   "HS_USDT0": {
+    "spend": 1248.665094,
+    "alloc_feusd": 1280.0,
+    "exactin_feusd": 1280.0000002317547
+   },
+   "PX_USDT0": {
+    "spend": 1248.140932,
+    "alloc_feusd": 1261.5816362713622,
+    "exactin_feusd": 1261.5816371812489
+   }
+  },
+  "X_exactin": 2541.5816374130036,
+  "rate_exact": 0.009240518347575487,
+  "rate_at_Xr": 0.009240518347686483,
+  "rev": 2526.171959,
+  "rev_direct": 2524.886817,
+  "neighbours": [
+   {
+    "block": 44985456,
+    "pool": "0x44a59f78",
+    "txhash": "0xee3eff5adbe86af105c5af314c233ccc768c6cdf94814cf0e07bba27bed6e4e2",
+    "feusd_out": 1324.795910674843,
+    "quote_in": 1316.872427,
+    "real_px": 0.9940190910833905,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 1324.795910674843,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44985457,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x7367b7c1e9898ff3a87638e9d3c1e06d121e2872aa1c1f4ac770584761b41f0d",
+    "feusd_out": 127.45343458576858,
+    "quote_in": 126.54645,
+    "real_px": 0.9928837964334477,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 127.45343458576858,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44985459,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x045ad8519c7afb165ee38c008b268013b75d1d8c2f3f3ea6ef237be76ee26324",
+    "feusd_out": 11.789996933437555,
+    "quote_in": 11.708803,
+    "real_px": 0.9931133202242588,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 11.789996933437555,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44985459,
+    "pool": "0x44a59f78",
+    "txhash": "0xc1dfaeb238e00ec6943859b407236cd68f5457ea25535c0eb01324f9222b171e",
+    "feusd_out": 122.97019469287744,
+    "quote_in": 122.167105,
+    "real_px": 0.993469232972403,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 122.97019469287744,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44985460,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x9d6625a21a3e5f70d5fd087430bd0eb7aa75126a61eccbf6a9e1098d610838ad",
+    "feusd_out": 411.9238604432922,
+    "quote_in": 390.443251,
+    "real_px": 0.9478529614182197,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 411.9238604432922,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44985460,
+    "pool": "0x44a59f78",
+    "txhash": "0x4fc5e0279b0f84a40d628909788aed2db8c6c518dec036fbc974cd58b65877b7",
+    "feusd_out": 32.33067733053543,
+    "quote_in": 31.479019,
+    "real_px": 0.9736578877754887,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 32.33067733053543,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44985460,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xc96fc222f625884d338ba1b8994d1458afec349ec027d062fa03e440f7216739",
+    "feusd_out": 141.72556707501877,
+    "quote_in": 138.042918,
+    "real_px": 0.9740156335160792,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44985460,
+    "pool": "0x44a59f78",
+    "txhash": "0x5c88f4195479c9db92f1f65c1c7f33cd969aff923ee55ef84e9e682e77246955",
+    "feusd_out": 731.6573217293327,
+    "quote_in": 722.349994,
+    "real_px": 0.9872791162571379,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44985461,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x6542b367e09b249b5017dda06030ef2a1fe5040f953a263374c4e72b35044221",
+    "feusd_out": 111.97727102851461,
+    "quote_in": 110.035098,
+    "real_px": 0.9826556495735635,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 111.97727102851461,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44985461,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x37a78dfefdd85628d3d894958a6e5c41241a93ec82c5b3bab05d524eff01cee7",
+    "feusd_out": 238.21607118861897,
+    "quote_in": 235.676872,
+    "real_px": 0.9893407729547834,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44985462,
+    "pool": "0x44a59f78",
+    "txhash": "0xc9f0f795f4ba83a23f0cbe81d0fcf9036b07dea1ace827939dacda2fa80aa947",
+    "feusd_out": 104.05072292101293,
+    "quote_in": 102.964356,
+    "real_px": 0.9895592563846229,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 104.05072292101293,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44985467,
+    "pool": "0x44a59f78",
+    "txhash": "0x6a8a9887cdbc62548b173334db82510f1b1d66528bd61fcfc82d95fd052adf48",
+    "feusd_out": 10.250884828332781,
+    "quote_in": 10.142476,
+    "real_px": 0.9894244418751886,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 10.250884828332781,
+    "quote_vs_real_bps": 0.0
+   }
+  ],
+  "redemptions": [
+   {
+    "txhash": "0x014b8a92bd2063594590558886783631c6644f0a88fd80ecf34562d338e1c32e",
+    "block": 44985243,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 115.8952279976235,
+    "atomic": true,
+    "pnl_flow_usd": 0.13974244771000116
+   },
+   {
+    "txhash": "0x0b340f6e2aa5c02b272306aa3b87dfb64a3067cd314ccbb8d2d6f5029f5fed61",
+    "block": 44985526,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 190.77372466005318,
+    "atomic": true,
+    "pnl_flow_usd": 0.1478372865452641
+   },
+   {
+    "txhash": "0x0ca50541d5c5dd6b9267ca146761bfc473afad407f617b24ebe1469bb4cbadd5",
+    "block": 44985516,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 350.81231961202997,
+    "atomic": true,
+    "pnl_flow_usd": 0.42697243339687907
+   },
+   {
+    "txhash": "0x407fd3b26aafbdf98de250392b978bbc6cae39ceb29610546ab48f953b9c0f25",
+    "block": 44985521,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 252.57615883045747,
+    "atomic": true,
+    "pnl_flow_usd": 0.25583173863551056
+   },
+   {
+    "txhash": "0x447265c69d8dfaaaccb8fa9f1f7002dfb7d1128e4bfd4f9e83f06e2d8e89d2e4",
+    "block": 44985393,
+    "frm": "0x7ec00e03581aa488dee2a50261ae8aec659c7ac5",
+    "to": "0x44776a75131a85aff0819fc687cfacefdc48123a",
+    "redeemed": 102.68077868632487,
+    "atomic": true,
+    "pnl_flow_usd": 0.04241555544104829
+   },
+   {
+    "txhash": "0x7219bea008798ffe2879c0fd7fdd494ce76a1306d2cd2713e4a12a4beab77dab",
+    "block": 44985532,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 134.62648331007318,
+    "atomic": true,
+    "pnl_flow_usd": 0.06419722442371274
+   },
+   {
+    "txhash": "0x7cdcdc34430115767d8fe5bf697f45b10653f3e3adc68ccdf7c59ff52e7c4043",
+    "block": 44985238,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 144.8124100114239,
+    "atomic": true,
+    "pnl_flow_usd": 0.1146461719430629
+   },
+   {
+    "txhash": "0x86db8575aafed507d655eac7762b422d8dbd6c56464d919b4fda84a0f109b3ee",
+    "block": 44985312,
+    "frm": "0x7ec00e03581aa488dee2a50261ae8aec659c7ac5",
+    "to": "0x44776a75131a85aff0819fc687cfacefdc48123a",
+    "redeemed": 97.75159110731735,
+    "atomic": true,
+    "pnl_flow_usd": 0.06469031653527921
+   },
+   {
+    "txhash": "0xaed16e44a42573ff5c443ad5a33d979ddb01efd4165c668e9598a8d8e978ec1d",
+    "block": 44985488,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 548.6339633832308,
+    "atomic": true,
+    "pnl_flow_usd": 1.33656902515001
+   },
+   {
+    "txhash": "0xbd8feee2bbe50cfd58190ae0c02a05ef88ad8e9a91aa5bf6dfbf3f92f8f64c37",
+    "block": 44985509,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 438.7255995446324,
+    "atomic": true,
+    "pnl_flow_usd": 0.8245311618312053
+   },
+   {
+    "txhash": "0xc805dad551aaab8125d4923c980b0ca9c45214b6d174e9749aab3032c45a03d5",
+    "block": 44985495,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 548.1821465143483,
+    "atomic": true,
+    "pnl_flow_usd": 0.92466814203298
+   },
+   {
+    "txhash": "0xed40e0f0afeaa6fae1a5d6dcd003ca44277012d0fdce9863a4c026c28f2be8ca",
+    "block": 44985501,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 438.53839977395285,
+    "atomic": true,
+    "pnl_flow_usd": 0.6632296149770673
+   },
+   {
+    "txhash": "0xee3eff5adbe86af105c5af314c233ccc768c6cdf94814cf0e07bba27bed6e4e2",
+    "block": 44985456,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 1324.795910674843,
+    "atomic": true,
+    "pnl_flow_usd": 0.17236936535787128
+   }
+  ]
+ },
+ {
+  "episode_id": 36,
+  "peak_block": 44970495,
+  "start_block": 44970495,
+  "peak_profit_usd": 22.119813189999917,
+  "exact_X": 955.1037387215098,
+  "exactin": {
+   "HS_USDT0": {
+    "spend": 614.755581,
+    "alloc_feusd": 640.0,
+    "exactin_feusd": 640.0000004901469
+   },
+   "PX_USDT0": {
+    "spend": 305.644871,
+    "alloc_feusd": 315.1037387215098,
+    "exactin_feusd": 315.1037387570672
+   }
+  },
+  "X_exactin": 955.1037392472142,
+  "rate_exact": 0.010103269276843943,
+  "rate_at_Xr": 0.010103269276893395,
+  "rev": 942.549395,
+  "rev_direct": 942.500255,
+  "neighbours": [
+   {
+    "block": 44970496,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xa7165f0a462cec88edecc380f070fc5aed031a80b40fb3bd8af509a9bf15184c",
+    "feusd_out": 420.88272815565455,
+    "quote_in": 400.186128,
+    "real_px": 0.9508257317986203,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 420.88272815565455,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44970496,
+    "pool": "0x44a59f78",
+    "txhash": "0xa0a56703cb233fb24120c9a0f4228f755293e884b42bdc662a94a840f16861c2",
+    "feusd_out": 87.6169861564832,
+    "quote_in": 82.797444,
+    "real_px": 0.9449930616436003,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 87.6169861564832,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44970496,
+    "pool": "0x44a59f78",
+    "txhash": "0x206986810a2f61b84046ab863c48734f281be5ab91e3d961bcf578fb4f4861ca",
+    "feusd_out": 1719.176455155985,
+    "quote_in": 1702.40844,
+    "real_px": 0.9902464839454402,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44970496,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xde8ad961aebe8515781a15363efd65dcb0781983d371c311c9f261f1892b770a",
+    "feusd_out": 208.9564458872358,
+    "quote_in": 204.562691,
+    "real_px": 0.9789728674385719,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44970497,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xd37e4d5088461dc4d94d5ccff0438c099d8b8245a51cc8517261c3903892d4bd",
+    "feusd_out": 314.8779698599083,
+    "quote_in": 311.747677,
+    "real_px": 0.9900587111213243,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 314.8779698599083,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44970500,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xa8a738846b51d0318d2f82737f074d6eb2c9228d074dfd4e358f208c0db33dd1",
+    "feusd_out": 20.08435270657887,
+    "quote_in": 19.7638,
+    "real_px": 0.9840396794827314,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44970501,
+    "pool": "0x44a59f78",
+    "txhash": "0x62c58a6a15a2946962258208c4bf45ee6e4259293d884a185da1245cfb057645",
+    "feusd_out": 289.1891220736637,
+    "quote_in": 285.144473,
+    "real_px": 0.9860138270600876,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 289.1891220736637,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44970501,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x0ec2d53edb7715fffa32f3a395c5e78221f3ffb2b9d73b9efc1d7407417890af",
+    "feusd_out": 88.83617986522613,
+    "quote_in": 87.621104,
+    "real_px": 0.9863222859529808,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 88.83617986522613,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44970501,
+    "pool": "0x44a59f78",
+    "txhash": "0xe4b3bac991cba4872d027cb7d2e48558f661437002014646d2ec18e8b1e78152",
+    "feusd_out": 43.702713037609584,
+    "quote_in": 43.206262,
+    "real_px": 0.9886402696056341,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44970502,
+    "pool": "0x44a59f78",
+    "txhash": "0x6b4d8f3986dbc607fa0f8d94ade01e0721668bc2360a7dfcb7bb674f2b156456",
+    "feusd_out": 425.78169082848,
+    "quote_in": 421.902065,
+    "real_px": 0.9908882276714832,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 425.78169082848,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44970502,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xb908f02ac04093a1e3a6891a2ee4a05711e126cdca66f0488a06ce32150082bb",
+    "feusd_out": 31.892789137396157,
+    "quote_in": 31.534588,
+    "real_px": 0.9887685854049013,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 31.892789137396157,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44970502,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x32c4d0042ac9f73f712c244294b412e078f84ba1be1769bd08638704ab382c57",
+    "feusd_out": 18.627453750419228,
+    "quote_in": 18.434934,
+    "real_px": 0.9896647307249442,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44970503,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xa8cab22b8d44de07b3134297d0c39b80c2e116298e9e1bcf0b0dd0a054fbeea2",
+    "feusd_out": 76.72182647672237,
+    "quote_in": 76.024512,
+    "real_px": 0.9909111330015855,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 76.72182647672237,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44970503,
+    "pool": "0x44a59f78",
+    "txhash": "0xcd4d1d285c68e36c8bb0bb72431d703874f1222a7a1fa93858e2f5a2e5495c03",
+    "feusd_out": 18.5447030744279,
+    "quote_in": 18.383458,
+    "real_px": 0.9913050603301248,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44970504,
+    "pool": "0x44a59f78",
+    "txhash": "0xca6470c98a7270d23671adf40ee3cc5d5d6ebe8414b49c3b9911bf63cfa14644",
+    "feusd_out": 134.09469568857492,
+    "quote_in": 133.021876,
+    "real_px": 0.9919995367224184,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 134.09469568857492,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44970505,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xdaf265e570873c5d485bf76e2714707e9d55384f656082d4144fa547efdd791c",
+    "feusd_out": 29.15804941512977,
+    "quote_in": 28.919407,
+    "real_px": 0.9918155562557645,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 29.15804941512977,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44970509,
+    "pool": "0x44a59f78",
+    "txhash": "0x4551d4e4e75185dec6f2baf7369acf79a12485f4bd0dd6155c6890b9304de7e4",
+    "feusd_out": 104.86549530036899,
+    "quote_in": 103.997198,
+    "real_px": 0.9917198951105709,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 104.86549530036899,
+    "quote_vs_real_bps": 0.0
+   }
+  ],
+  "redemptions": []
+ },
+ {
+  "episode_id": 3,
+  "peak_block": 43712696,
+  "start_block": 43712696,
+  "peak_profit_usd": 17.5476826559321,
+  "exact_X": 2548.8641849137575,
+  "exactin": {
+   "PX_USDT0": {
+    "spend": 2518.975867,
+    "alloc_feusd": 2548.8641849137575,
+    "exactin_feusd": 2548.8641853428144
+   }
+  },
+  "X_exactin": 2548.8641853428144,
+  "rate_exact": 0.005268454493529886,
+  "rate_at_Xr": 0.005268454493568259,
+  "rev": 2536.547728,
+  "rev_direct": 2535.122892,
+  "neighbours": [
+   {
+    "block": 43712697,
+    "pool": "0x44a59f78",
+    "txhash": "0xdca143552f22fc786aacf32498c25a825c1ee321442005fbfbafda0b143ec7d1",
+    "feusd_out": 202.70884365775404,
+    "quote_in": 191.546698,
+    "real_px": 0.94493508296757,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 202.70884365775404,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712697,
+    "pool": "0x44a59f78",
+    "txhash": "0xe13f732c699591dee95009cb8691effe3455707f7f0069bc6632d4b3766d6941",
+    "feusd_out": 1512.4943590703401,
+    "quote_in": 1498.288631,
+    "real_px": 0.9906077480652081,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43712698,
+    "pool": "0x44a59f78",
+    "txhash": "0xcebe32e505eb77875312e3d86bdb1742b86871cf5cc59764f1915e469709ed27",
+    "feusd_out": 368.9160039258966,
+    "quote_in": 366.872154,
+    "real_px": 0.9944598501985642,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 368.9160039258966,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712698,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x4a4423a5f8367922b35a7ea3dd7e8201d394e85de0e413d95e60fd08c08545f3",
+    "feusd_out": 95.67961926924899,
+    "quote_in": 94.843164,
+    "real_px": 0.9912577487699324,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 95.67961926924899,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712698,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xa97ccf46b52f3efad4b268b6cff0b35e48fd440d539677237ebc10c32c1b7ad4",
+    "feusd_out": 34.59767854159483,
+    "quote_in": 34.345856,
+    "real_px": 0.9927214035100048,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43712698,
+    "pool": "0x44a59f78",
+    "txhash": "0x06b7967ce8ce21dcedaf3e001ddeecaa651c36922c821e1f865c565c62c964b7",
+    "feusd_out": 2061.726248741782,
+    "quote_in": 2051.57007,
+    "real_px": 0.9950739441048588,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43712699,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x0e9d3f05ffe40643614dcaa824367a5027f638fe14882abeffbd4aa7a23d28b4",
+    "feusd_out": 101.19204497141,
+    "quote_in": 100.604044,
+    "real_px": 0.9941892569561558,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 101.19204497141,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712699,
+    "pool": "0x44a59f78",
+    "txhash": "0xb10415d32fe406eeb29d15ba0afa3ca838c762a2ea24fb1ce9bfcf8f39c631d9",
+    "feusd_out": 25.963674163179896,
+    "quote_in": 25.849387,
+    "real_px": 0.9955981898994106,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 25.963674163179896,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712699,
+    "pool": "0x44a59f78",
+    "txhash": "0x10e758a8f56505eb014e970d05bce59234b6a56ca5f1cf8c64f7daeeec0ce58e",
+    "feusd_out": 13.63466037206923,
+    "quote_in": 13.574779,
+    "real_px": 0.9956081508130632,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43712700,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xc79823f14fdf28dac36b412412ce3c4d80d48462a4758caf4a672c9ea43298c2",
+    "feusd_out": 20.132216283084045,
+    "quote_in": 20.037341,
+    "real_px": 0.9952873900344612,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 20.132216283084045,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712700,
+    "pool": "0x44a59f78",
+    "txhash": "0xf2645221b48354500444afe727a9e25bebbdaffc35cab3a75d1bec1a2ba818e0",
+    "feusd_out": 34.246278434720026,
+    "quote_in": 34.096284,
+    "real_px": 0.9956201245339418,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 34.246278434720026,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712701,
+    "pool": "0x44a59f78",
+    "txhash": "0x660e6549c6530201f41235879fbb7383fba0c4db1c2043d71981b8162ae59236",
+    "feusd_out": 130.94413915114703,
+    "quote_in": 130.376041,
+    "real_px": 0.9956615228842637,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 130.94413915114703,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712701,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xb60eebf18fb3dcfbc1f68f0b54bfc96f04ebf0ddbe082b2cd18891d7b633d492",
+    "feusd_out": 5.9246516804605465,
+    "quote_in": 5.89798,
+    "real_px": 0.9954981859020489,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 5.9246516804605465,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712708,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xadeff186acdff96ad94cb7809f5c0ce42835554086efde7ceeef1ce90de0a19f",
+    "feusd_out": 0.7054512232503848,
+    "quote_in": 0.702314,
+    "real_px": 0.9955528842434634,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 0.7054512232503848,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712710,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xf41ba08b9bcf2a3eb82cf5c29aa6bf98ab11c23484e8dc411bc8d0ce8583e728",
+    "feusd_out": 2.5395596354138097,
+    "quote_in": 2.52833,
+    "real_px": 0.9955781170651739,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 2.5395596354138097,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43712711,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xf851f82adba14978ec9ee9ed0c8153f23dac9ef873021d3a7b6e48e4938b6971",
+    "feusd_out": 2.3340272842227785,
+    "quote_in": 2.323799,
+    "real_px": 0.9956177529320596,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 2.3340272842227785,
+    "quote_vs_real_bps": 0.0
+   }
+  ],
+  "redemptions": []
+ },
+ {
+  "episode_id": 39,
+  "peak_block": 44973336,
+  "start_block": 44973336,
+  "peak_profit_usd": 9.059525560897304,
+  "exact_X": 634.4442024546952,
+  "exactin": {
+   "PX_USDT0": {
+    "spend": 618.530398,
+    "alloc_feusd": 634.4442024546952,
+    "exactin_feusd": 634.4442027920436
+   }
+  },
+  "X_exactin": 634.4442027920436,
+  "rate_exact": 0.00966085396477072,
+  "rate_at_Xr": 0.009660853964802455,
+  "rev": 627.619013,
+  "rev_direct": 627.661831,
+  "neighbours": [
+   {
+    "block": 44973337,
+    "pool": "0x44a59f78",
+    "txhash": "0x5cb6fbededb18f2aa5634b4351079b500f60f03eb7c078a3b84c3882e07f2548",
+    "feusd_out": 138.73113580177997,
+    "quote_in": 130.604105,
+    "real_px": 0.9414188404440664,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 138.73113580177997,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44973337,
+    "pool": "0x44a59f78",
+    "txhash": "0xc18a9496cdf966a0fead028e009c100440aa087cb67648a96ff05abaf665fd23",
+    "feusd_out": 37.913718961523145,
+    "quote_in": 36.826052,
+    "real_px": 0.9713120476884114,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44973338,
+    "pool": "0x44a59f78",
+    "txhash": "0xff588b528c28856520dc5ce6dc0b468451ecdde9d09e201612f5292c0416f7e2",
+    "feusd_out": 138.27177924073484,
+    "quote_in": 135.845408,
+    "real_px": 0.982452158683006,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 138.27177924073484,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44973338,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x3b22b120407a6918ed52b274bf8aa055da736a9dee61b3ebb7a7757490d72d26",
+    "feusd_out": 73.30405830875632,
+    "quote_in": 72.339423,
+    "real_px": 0.9868406288681414,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 73.30405830875632,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44973338,
+    "pool": "0x44a59f78",
+    "txhash": "0x351c18113e80de961046395255ce080b5722092c6c896df234571c9a83791018",
+    "feusd_out": 71.24438075583691,
+    "quote_in": 70.149058,
+    "real_px": 0.9846258365331194,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44973339,
+    "pool": "0x44a59f78",
+    "txhash": "0x07820abd1348f06dfc4f89717f7cc49053153e6d70c7efb35a9e6f105c414422",
+    "feusd_out": 265.14479626107635,
+    "quote_in": 261.783896,
+    "real_px": 0.98732428352934,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 265.14479626107635,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44973339,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xd23a63e7583cd4e379bcceb572f0614ce96e5da24c908fafce837cf7376ad904",
+    "feusd_out": 10.772799168829218,
+    "quote_in": 10.617916,
+    "real_px": 0.985622755385864,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 10.772799168829218,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44973340,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xd2112bb7d60aee2e5176425c81bb5289d2589f52e03a9736a45e48d1702e70af",
+    "feusd_out": 59.11494235217147,
+    "quote_in": 58.35119,
+    "real_px": 0.9870802148867627,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 59.11494235217147,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44973341,
+    "pool": "0x44a59f78",
+    "txhash": "0x8235af53dd66c36e7ed978001e4dbc34b9bbcf94cf655febcc0e87b56ae62bca",
+    "feusd_out": 23.44864208454524,
+    "quote_in": 23.168906,
+    "real_px": 0.9880702650696513,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 23.44864208454524,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44973341,
+    "pool": "0x44a59f78",
+    "txhash": "0x9caa359dc488ec27ae4193ec5c38ad7f519a9bd612ed2c8df7f0f26c8316ec77",
+    "feusd_out": 101.12379798370019,
+    "quote_in": 100.0,
+    "real_px": 0.9888869088571878,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44973341,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x99a8996525ace9c8e37d037c43a2f18d57896825f4fbbd0e01ebdddb49a876f3",
+    "feusd_out": 5.1137227178236895,
+    "quote_in": 5.05447,
+    "real_px": 0.9884129975179987,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 5.1137227178236895,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44973342,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x52ab84d42474718c47b53851494b59d78bec73fb5f05ff6a34ee96f7569d6199",
+    "feusd_out": 15.963858239509326,
+    "quote_in": 15.78485,
+    "real_px": 0.9887866556553169,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 15.963858239509326,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44973344,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xee872a6d09b92e54c91aba979f7b3533a9d40a9d3ebf9098e3b73b1577779164",
+    "feusd_out": 3.0660297920998825,
+    "quote_in": 3.032682,
+    "real_px": 0.9891234611660302,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 3.0660297920998825,
+    "quote_vs_real_bps": 0.0
+   }
+  ],
+  "redemptions": []
+ },
+ {
+  "episode_id": 169,
+  "peak_block": 45791611,
+  "start_block": 45791590,
+  "peak_profit_usd": 6.450761512109586,
+  "exact_X": 4948.5175186915785,
+  "exactin": {
+   "HS_USDT0": {
+    "spend": 318.96784,
+    "alloc_feusd": 320.0,
+    "exactin_feusd": 320.00000045787004
+   },
+   "PX_USDT0": {
+    "spend": 4615.05804,
+    "alloc_feusd": 4628.5175186915785,
+    "exactin_feusd": 4628.517519679392
+   }
+  },
+  "X_exactin": 4948.517520137261,
+  "rate_exact": 0.005810641578147236,
+  "rate_at_Xr": 0.005810641578292032,
+  "rev": 4940.537317,
+  "rev_direct": 4932.311974,
+  "neighbours": [
+   {
+    "block": 45791616,
+    "pool": "0x44a59f78",
+    "txhash": "0x8c54731d3b07f747db1a8066352f629a064780ee851ab61b7ac82877741868b9",
+    "feusd_out": 1321.8148707453552,
+    "quote_in": 1316.872427,
+    "real_px": 0.9962608653793037,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 1321.8148707453552,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 45791617,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xfd9ee3b215d2711c9b58dbef4145162e4ff336f4d0b1eac6a39590c0d38840b8",
+    "feusd_out": 84.50734415906898,
+    "quote_in": 84.178404,
+    "real_px": 0.9961075553569663,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 84.50734415906898,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 45791626,
+    "pool": "0x44a59f78",
+    "txhash": "0x5cfaf024ada3d9c8f2e3177d04072a5de4f084722f441e9b017a25cf750601b1",
+    "feusd_out": 1981.4415635163978,
+    "quote_in": 1975.308641,
+    "real_px": 0.9969048178713311,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 1981.4415635163978,
+    "quote_vs_real_bps": 0.0
+   }
+  ],
+  "redemptions": [
+   {
+    "txhash": "0x00387d4bca1b72f4dbf427484a4e15ce36d1190446f9c34c0820c8640c9b4b13",
+    "block": 45791651,
+    "frm": "0x6b78f49000fc7454d0e81681a8f3eda741994c50",
+    "to": "0xe551a6cd46d55d31d10856fd7f94c41cb1f684d0",
+    "redeemed": 586.7344121879487,
+    "atomic": true,
+    "pnl_flow_usd": 0.2116806326062046
+   },
+   {
+    "txhash": "0x5cfaf024ada3d9c8f2e3177d04072a5de4f084722f441e9b017a25cf750601b1",
+    "block": 45791626,
+    "frm": "0x6b78f49000fc7454d0e81681a8f3eda741994c50",
+    "to": "0xe551a6cd46d55d31d10856fd7f94c41cb1f684d0",
+    "redeemed": 1981.4415635163978,
+    "atomic": true,
+    "pnl_flow_usd": 1.777228969709814
+   },
+   {
+    "txhash": "0x8c54731d3b07f747db1a8066352f629a064780ee851ab61b7ac82877741868b9",
+    "block": 45791616,
+    "frm": "0x6b78f49000fc7454d0e81681a8f3eda741994c50",
+    "to": "0xe551a6cd46d55d31d10856fd7f94c41cb1f684d0",
+    "redeemed": 1321.8148707453552,
+    "atomic": true,
+    "pnl_flow_usd": 3.3087535284885874
+   },
+   {
+    "txhash": "0xe0ab6cd30bbe59f272b2c56ab336826617f54103ccbdfa11e287425bbdcaa9cb",
+    "block": 45791639,
+    "frm": "0x6b78f49000fc7454d0e81681a8f3eda741994c50",
+    "to": "0xe551a6cd46d55d31d10856fd7f94c41cb1f684d0",
+    "redeemed": 880.2591147217586,
+    "atomic": true,
+    "pnl_flow_usd": 0.44277458041104834
+   },
+   {
+    "txhash": "0xe7e118171ef81ebb9f926d3045ed154ac9bf88371a442ff4fe07bec48d4cfdbe",
+    "block": 45791590,
+    "frm": "0x6b78f49000fc7454d0e81681a8f3eda741994c50",
+    "to": "0xe551a6cd46d55d31d10856fd7f94c41cb1f684d0",
+    "redeemed": 391.7891832133866,
+    "atomic": true,
+    "pnl_flow_usd": 0.1440226994301866
+   }
+  ]
+ },
+ {
+  "episode_id": 9,
+  "peak_block": 43763588,
+  "start_block": 43763588,
+  "peak_profit_usd": 5.276630997855219,
+  "exact_X": 157.92110400028776,
+  "exactin": {
+   "HS_WHYPE": {
+    "spend": 2.0083015544380736,
+    "alloc_feusd": 157.92110400028776,
+    "exactin_feusd": 157.92110400028776
+   }
+  },
+  "X_exactin": 157.92110400028776,
+  "rate_exact": 0.005743987662127551,
+  "rate_at_Xr": 0.005743987662127551,
+  "rev": 5.426416,
+  "rev_direct": 5.425632,
+  "neighbours": [],
+  "redemptions": []
+ },
+ {
+  "episode_id": 0,
+  "peak_block": 43388390,
+  "start_block": 43388390,
+  "peak_profit_usd": 4.4488209055388985,
+  "exact_X": 3087.810168614768,
+  "exactin": {
+   "PX_USDT0": {
+    "spend": 3072.408921,
+    "alloc_feusd": 3087.810168614768,
+    "exactin_feusd": 3087.810169114824
+   }
+  },
+  "X_exactin": 3087.810169114824,
+  "rate_exact": 0.005397087283125923,
+  "rate_at_Xr": 0.005397087283170705,
+  "rev": 3076.877171,
+  "rev_direct": 3074.941005,
+  "neighbours": [
+   {
+    "block": 43388391,
+    "pool": "0x44a59f78",
+    "txhash": "0xf409d51eed8b6a875130e05ffe3af4341ce4b9ca8311cf8e1802362aefaaa851",
+    "feusd_out": 570.6128723851276,
+    "quote_in": 567.404088,
+    "real_px": 0.9943766000726287,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 570.6128723851276,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388391,
+    "pool": "0x44a59f78",
+    "txhash": "0x6880c289178748cc2ebadfa6ca1e731fb7426f10d4b1c85eb1b7acffb34c81dd",
+    "feusd_out": 27.192665826579972,
+    "quote_in": 27.043869,
+    "real_px": 0.9945280529857236,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43388391,
+    "pool": "0x44a59f78",
+    "txhash": "0x599ef2c9229af59fd2afc0e219a7d21fdefcf934eab2cd0dddab7e75acb7372a",
+    "feusd_out": 935.4758235903704,
+    "quote_in": 930.585139,
+    "real_px": 0.9947719818438494,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43388392,
+    "pool": "0x44a59f78",
+    "txhash": "0x10ecfb3004cbcbe93903955007d320c8d1fa1c7e8d6262a9b9567f72dcb66ad7",
+    "feusd_out": 307.38150111280976,
+    "quote_in": 305.871078,
+    "real_px": 0.995086161309833,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 307.38150111280976,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388392,
+    "pool": "0x44a59f78",
+    "txhash": "0x2af880be42ce57604df27e1005a937cfb4070b1dab82f7312768f1296c5f74ba",
+    "feusd_out": 291.54149859114466,
+    "quote_in": 290.152648,
+    "real_px": 0.9952361821632385,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43388392,
+    "pool": "0x44a59f78",
+    "txhash": "0x0b29b0bb7e77c1abba7c55ccd72de4354444be9d0d8a025ac60aa67c2354b52a",
+    "feusd_out": 10.059303907027779,
+    "quote_in": 10.012144,
+    "real_px": 0.9953118120832564,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43388393,
+    "pool": "0x44a59f78",
+    "txhash": "0x85e58cb0bd81202649359983d6ce5d83949a3fcb768844045b9d29ccd9ea8737",
+    "feusd_out": 35.277728950783256,
+    "quote_in": 35.112739,
+    "real_px": 0.9953231130322068,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 35.277728950783256,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388393,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x184b01437798209544cd79cae80ec5be67beb5fc42273cb69d00eb834d87a5a3",
+    "feusd_out": 12.181757442892918,
+    "quote_in": 12.131914,
+    "real_px": 0.9959083536898038,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 12.181757442892918,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388393,
+    "pool": "0x44a59f78",
+    "txhash": "0x239d6947a33f54a7724b60a8e6c4b9c90c2b8815b91c9ed43cad403cbb0acf2f",
+    "feusd_out": 36.057784466530876,
+    "quote_in": 35.88979,
+    "real_px": 0.9953409653694388,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43388394,
+    "pool": "0x44a59f78",
+    "txhash": "0x715a8b0a6350f721e51d6d8afe3a4cd20a9ee96dba53aba3243531decc504a6c",
+    "feusd_out": 10.118790912493472,
+    "quote_in": 10.071765,
+    "real_px": 0.995352615455725,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 10.118790912493472,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388394,
+    "pool": "0x44a59f78",
+    "txhash": "0x2886641f784927b7a8b2052b3acee59d4fe8b88313198bbaad242652a4b11e35",
+    "feusd_out": 7.028220609378358,
+    "quote_in": 6.995588,
+    "real_px": 0.9953569173206069,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43388395,
+    "pool": "0x44a59f78",
+    "txhash": "0x499a243272259ea0fcea8243de413d4cd64adeb7e8e2e1516295dd81397de795",
+    "feusd_out": 30.630051337212368,
+    "quote_in": 30.48812,
+    "real_px": 0.9953662716510064,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 30.630051337212368,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388396,
+    "pool": "0x44a59f78",
+    "txhash": "0x80b7f1cd6a37ba3985beb68c547f98668f9628bee5c16cfd2e0aa6a9eb663a78",
+    "feusd_out": 106.62688932952854,
+    "quote_in": 106.136476,
+    "real_px": 0.995400659884085,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 106.62688932952854,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388396,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x08a87391233d27d5bbc32b776c245b43d92c3397fc673a726ffa8a291daa91f2",
+    "feusd_out": 2.681737057359276,
+    "quote_in": 2.669922,
+    "real_px": 0.995594252118472,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 2.681737057359276,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388397,
+    "pool": "0x44a59f78",
+    "txhash": "0x8670d4d6aa9ebf4140139fe5e3a3f878c19511b0d9af5acd5ecdb03634dd4042",
+    "feusd_out": 2.658024971252188,
+    "quote_in": 2.645873,
+    "real_px": 0.9954281952262987,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 2.658024971252188,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388397,
+    "pool": "0x44a59f78",
+    "txhash": "0xc2e0286432100f7e214230703e6b7947ec56332c6407cee0975100d4363f0aa8",
+    "feusd_out": 1.3850267534218406,
+    "quote_in": 1.378696,
+    "real_px": 0.9954291471943052,
+    "first_in_block": "False"
+   },
+   {
+    "block": 43388398,
+    "pool": "0x44a59f78",
+    "txhash": "0xbdea23abb61977303331d530fa84272eca2e3060f49c10bcc5864073c4775609",
+    "feusd_out": 4.343675859482626,
+    "quote_in": 4.323828,
+    "real_px": 0.995430630616855,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 4.343675859482626,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388400,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xfdd14c9618be0e95e6291daabbe21e2faaff57706b67ef39a18f29410b01f5b6",
+    "feusd_out": 261.0524626409706,
+    "quote_in": 260.122948,
+    "real_px": 0.9964393569339779,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 261.0524626409706,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388401,
+    "pool": "0x44a59f78",
+    "txhash": "0x1171873f85396abf03de7b0b2e021604d0038399261f1059473190f1fa1e154c",
+    "feusd_out": 199.46910662079742,
+    "quote_in": 198.567818,
+    "real_px": 0.9954815628541875,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 199.46910662079742,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 43388401,
+    "pool": "0x44a59f78",
+    "txhash": "0xef81dc2854260bd0dd030a0879ce6c0014664fc4630e1c996bade0f461716305",
+    "feusd_out": 70.75272226258193,
+    "quote_in": 70.437822,
+    "real_px": 0.9955492841474954,
+    "first_in_block": "False"
+   }
+  ],
+  "redemptions": [
+   {
+    "txhash": "0x148ff9e1d2989abe2f504dd84865fcf6c9e872c90ef3baa7b5f4bc928d0cc53e",
+    "block": 43388435,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 1320.0767810974987,
+    "atomic": true,
+    "pnl_flow_usd": 0.333953359343687
+   },
+   {
+    "txhash": "0x2f8fb927b432b797d0887c11506640b2d51ba8b6004761f862f9288e71219df8",
+    "block": 43388456,
+    "frm": "0x7ec00e03581aa488dee2a50261ae8aec659c7ac5",
+    "to": "0xf93afa0472683f281741f78da58b5e78ad113c9a",
+    "redeemed": 261.6008777552149,
+    "atomic": true,
+    "pnl_flow_usd": 0.02718305160921003
+   },
+   {
+    "txhash": "0x6e3700aa4e5a5e38524689e0122a564e978981a2b6315aeaf61d38f5154f0b82",
+    "block": 43388428,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 2228.9021531628755,
+    "atomic": true,
+    "pnl_flow_usd": 1.460913672380776
+   },
+   {
+    "txhash": "0xadce359a97cd7955b3e676f1fd18a06baf8a0e51b2b88dc9c78abdf59ea9e8d3",
+    "block": 43388451,
+    "frm": "0x7ec00e03581aa488dee2a50261ae8aec659c7ac5",
+    "to": "0xf93afa0472683f281741f78da58b5e78ad113c9a",
+    "redeemed": 204.49273064699798,
+    "atomic": true,
+    "pnl_flow_usd": 0.051731608974450574
+   },
+   {
+    "txhash": "0xf6bc17d574afda0427c75b6502372fc538097f80ee50aae55eb77bd6822f7aad",
+    "block": 43388409,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 2230.8668615409792,
+    "atomic": true,
+    "pnl_flow_usd": 2.342454901346608
+   },
+   {
+    "txhash": "0xfdd14c9618be0e95e6291daabbe21e2faaff57706b67ef39a18f29410b01f5b6",
+    "block": 43388400,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0xd63dec7712975d3dfe1884bd4346f3f061e70bb5",
+    "redeemed": 261.05246264097065,
+    "atomic": true,
+    "pnl_flow_usd": 0.1874363188405303
+   }
+  ]
+ },
+ {
+  "episode_id": 44,
+  "peak_block": 44982725,
+  "start_block": 44982604,
+  "peak_profit_usd": 4.3853398738164735,
+  "exact_X": 2231.928519779955,
+  "exactin": {
+   "PX_USDT0": {
+    "spend": 2136.629276,
+    "alloc_feusd": 2151.928519779955,
+    "exactin_feusd": 2151.9285199029014
+   },
+   "HS_USDT0": {
+    "spend": 79.505641,
+    "alloc_feusd": 80.0,
+    "exactin_feusd": 80.0000004315782
+   }
+  },
+  "X_exactin": 2231.92852033448,
+  "rate_exact": 0.009185249743707005,
+  "rate_at_Xr": 0.0091852497437609,
+  "rev": 2220.56862,
+  "rev_direct": 2220.003373,
+  "neighbours": [
+   {
+    "block": 44982721,
+    "pool": "0x44a59f78",
+    "txhash": "0x8084ebfeb048cf0bd3c8ea3d69ea392486bcb27201a592a59771b6a6c105fc53",
+    "feusd_out": 40.10414010974054,
+    "quote_in": 39.75435,
+    "real_px": 0.9912779551242495,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 40.10414010974054,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982721,
+    "pool": "0x44a59f78",
+    "txhash": "0x40f10eefb9c35d7a401d4c2e62817d6bacaddf52b8417997cb0ae45d8ce890c7",
+    "feusd_out": 102.83992853577895,
+    "quote_in": 102.01,
+    "real_px": 0.9919298997228474,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44982722,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xb60722349e28314c426b8aaf36237d5ad0920dbd15de0401875179e46fe3c850",
+    "feusd_out": 17.12471734596949,
+    "quote_in": 16.985199,
+    "real_px": 0.991852808828852,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 17.12471734596949,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982722,
+    "pool": "0x44a59f78",
+    "txhash": "0x15a59a125ef4f33724dc6c87eb69d847a7e399ffaf0c377900a62fa2553bc2d6",
+    "feusd_out": 295.7912322848673,
+    "quote_in": 293.848878,
+    "real_px": 0.9934333608543316,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44982723,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xf898fea47d48bad6b284238bd982c393e7a7d5f9c2a7afc9d7f61970b50aec56",
+    "feusd_out": 74.14776156236627,
+    "quote_in": 73.619766,
+    "real_px": 0.9928791436013592,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 74.14776156236627,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982726,
+    "pool": "0x44a59f78",
+    "txhash": "0xb641edca0e12f4f4614987486e0f88d336a174aeef88c2cddcf4b4cadba0ce83",
+    "feusd_out": 123.75580157513403,
+    "quote_in": 122.059494,
+    "real_px": 0.9862931066378802,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 123.75580157513403,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982726,
+    "pool": "0x44a59f78",
+    "txhash": "0x6b73b9acd016e085c53c7e28de3235a590cd21440d3dba5d58050999f6583a7a",
+    "feusd_out": 68.61232303553162,
+    "quote_in": 67.779334,
+    "real_px": 0.9878594835639039,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44982726,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x50d87e24c3ff4773025856d83796c3ac1f44c990d0f2de8f864120b6de8bb14d",
+    "feusd_out": 83.25148961406805,
+    "quote_in": 82.34982,
+    "real_px": 0.9891693275610087,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44982726,
+    "pool": "0x44a59f78",
+    "txhash": "0x1d85bc2b6ff33f518097da23762ce14e41ad17c2d0fe6850220e7b705689c37e",
+    "feusd_out": 89.22498842592125,
+    "quote_in": 88.237577,
+    "real_px": 0.9889334653515697,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44982727,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x54da0330ac5cf335b515afa905d9fc96d54f92d96c2ddd0428090256de54e287",
+    "feusd_out": 30.68110511954832,
+    "quote_in": 30.349049,
+    "real_px": 0.9891771786493847,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 30.68110511954832,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982727,
+    "pool": "0x44a59f78",
+    "txhash": "0xc2787ae0a4fe21af1c6836e46c1a9a576e56bf7d6f5f1a742985b2a1ede7c6b4",
+    "feusd_out": 19.086651982348293,
+    "quote_in": 18.885815,
+    "real_px": 0.9894776211912896,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 19.086651982348293,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982727,
+    "pool": "0x44a59f78",
+    "txhash": "0xb69e783c81c93052d3be0dc26f6ca02263c983092890f6658f622a55acf03841",
+    "feusd_out": 430.30235795380264,
+    "quote_in": 426.653009,
+    "real_px": 0.9915191053770743,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44982728,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xe881f750a4aa74c2e513e52925537530075a0f662e5151ec2e8a7e7970271585",
+    "feusd_out": 107.67075714396502,
+    "quote_in": 106.710059,
+    "real_px": 0.9910774460081071,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 107.67075714396502,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982732,
+    "pool": "0x44a59f78",
+    "txhash": "0x685fe2fdbab9b14821e73842f23bfda62bb707719bc36d0e123e8890811e3f28",
+    "feusd_out": 37.579240086182615,
+    "quote_in": 37.231871,
+    "real_px": 0.9907563568239811,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 37.579240086182615,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982732,
+    "pool": "0x44a59f78",
+    "txhash": "0x5a25540bfb82e0ad9a7c2fba6e30969a9686e177447e0d1cbb6bed83e943d638",
+    "feusd_out": 296.13995868471574,
+    "quote_in": 293.848878,
+    "real_px": 0.9922635206174425,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44982733,
+    "pool": "0x7d31b4a8",
+    "txhash": "0x767acc985e63c50cd6b57605ac53f8f3b8c153d209e5109cd0e8d513d745bc9e",
+    "feusd_out": 63.22730809096048,
+    "quote_in": 62.711246,
+    "real_px": 0.9918379873105138,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 63.22730809096048,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982736,
+    "pool": "0x44a59f78",
+    "txhash": "0x629693400b4c19e9c883bf8e6d872f4dc18d4d137229c0035424ea3fd33f5033",
+    "feusd_out": 75.53108748403602,
+    "quote_in": 74.765003,
+    "real_px": 0.9898573619213685,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 75.53108748403602,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982736,
+    "pool": "0x44a59f78",
+    "txhash": "0x8e77836c255b1c70383e12e9f6fec8930bae0c28802af88ca0c2329b3152f9cc",
+    "feusd_out": 31.009422198271615,
+    "quote_in": 30.709965,
+    "real_px": 0.9903430255373057,
+    "first_in_block": "False"
+   },
+   {
+    "block": 44982737,
+    "pool": "0x44a59f78",
+    "txhash": "0x173f47277787b12072f5c240974a6acaaccfe0b15f81f8941d62cfeb239eb3b6",
+    "feusd_out": 149.82056218404827,
+    "quote_in": 148.497396,
+    "real_px": 0.9911683271991544,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 149.82056218404827,
+    "quote_vs_real_bps": 0.0
+   },
+   {
+    "block": 44982738,
+    "pool": "0x7d31b4a8",
+    "txhash": "0xd4598d9450c396da1e6355f6041553680db58ce823daffca447e89d1707c8356",
+    "feusd_out": 39.93017255325389,
+    "quote_in": 39.564694,
+    "real_px": 0.9908470580044086,
+    "first_in_block": "True",
+    "quoted_feusd_at_b-1": 39.93017255325389,
+    "quote_vs_real_bps": 0.0
+   }
+  ],
+  "redemptions": [
+   {
+    "txhash": "0x0be6ec2f9195533af1631138467965f8fbe2d4d44968670c0bebe23b4315040c",
+    "block": 44982621,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 296.06952561550327,
+    "atomic": true,
+    "pnl_flow_usd": 0.3433068934878096
+   },
+   {
+    "txhash": "0x15a59a125ef4f33724dc6c87eb69d847a7e399ffaf0c377900a62fa2553bc2d6",
+    "block": 44982722,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 295.7912322848673,
+    "atomic": true,
+    "pnl_flow_usd": 0.4150310107930256
+   },
+   {
+    "txhash": "0x369da088ad2113f3415383c2c85fd853408c9c42d26fc7ffeb6c5a2c85542fd4",
+    "block": 44982717,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 295.8417146231757,
+    "atomic": true,
+    "pnl_flow_usd": 0.46177319734164024
+   },
+   {
+    "txhash": "0x3d4281fad38eb2e36deebcd50513e45b6fa4ec60fd64f1dd508c660f89fab348",
+    "block": 44982650,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 56.641508193734055,
+    "atomic": true,
+    "pnl_flow_usd": 0.11405135386051139
+   },
+   {
+    "txhash": "0x53b5db0c04f01d28a816872980d3a0bf99d13bc755f3079ed788605c5a1d52fa",
+    "block": 44982710,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 296.9732777671133,
+    "atomic": true,
+    "pnl_flow_usd": 1.6305330271513343
+   },
+   {
+    "txhash": "0x5a25540bfb82e0ad9a7c2fba6e30969a9686e177447e0d1cbb6bed83e943d638",
+    "block": 44982732,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 296.13995868471574,
+    "atomic": true,
+    "pnl_flow_usd": 0.8125652740051271
+   },
+   {
+    "txhash": "0x9ce7d990e39d44491a1434ad81f0663757af65225658091fb3da8a49446ecb24",
+    "block": 44982655,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 236.83255870994407,
+    "atomic": true,
+    "pnl_flow_usd": 0.29576361214517005
+   },
+   {
+    "txhash": "0xbd220b9c7c407ac4074a241557ef724aa4bfb8f65c73e07bd1c8052089085cfb",
+    "block": 44982682,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 296.00422520700045,
+    "atomic": true,
+    "pnl_flow_usd": 0.5836828163823888
+   },
+   {
+    "txhash": "0xc517ce89982880b34a3e382825f0c49f1316bfdff6cdcd38539bd0a3491bb55e",
+    "block": 44982666,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 296.06931917569517,
+    "atomic": true,
+    "pnl_flow_usd": 0.5650147363019009
+   },
+   {
+    "txhash": "0xc70ee918dfb3bc19b8d6f16b486b8c62107a99bbc6a3108b2fe0043ce1b0fed8",
+    "block": 44982646,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 296.1963326394528,
+    "atomic": true,
+    "pnl_flow_usd": 0.532493762261111
+   },
+   {
+    "txhash": "0xc83402bbc3ba094b7f506cbae243385453997290921161f270eff3ca9123a461",
+    "block": 44982706,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 295.91980836593666,
+    "atomic": true,
+    "pnl_flow_usd": 0.5766996577221218
+   },
+   {
+    "txhash": "0xce4fcb3dc2a9bbc5b94b78fe2671960351d21166689b5e6ccc13c537f2890e8b",
+    "block": 44982615,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 296.1077118076551,
+    "atomic": true,
+    "pnl_flow_usd": 0.39252938613276744
+   },
+   {
+    "txhash": "0xd2dceaadc50f08fe126fdd6071ddfa055b6172fc3a5c0f2be2bdff13291b072f",
+    "block": 44982696,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 236.924585294741,
+    "atomic": true,
+    "pnl_flow_usd": 0.6578378292698601
+   },
+   {
+    "txhash": "0xda04deb3a2e1c71c515840ca1e84decb4a4ddac9237a35be553cce4d8ec2ba46",
+    "block": 44982632,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 236.89560183081028,
+    "atomic": true,
+    "pnl_flow_usd": 0.31275167381087016
+   },
+   {
+    "txhash": "0xe4e7f9187c48e8ebba80d842116e9d65d7c53c9eebfe048bb2cca504b9056ae7",
+    "block": 44982674,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 296.111631689364,
+    "atomic": true,
+    "pnl_flow_usd": 0.5970141046379301
+   },
+   {
+    "txhash": "0xe7bb7773019b5f724d4b9012c6ebd7fe0d4bd00a4bc09b9c9931f1225c20afad",
+    "block": 44982604,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 151.76228976417693,
+    "atomic": true,
+    "pnl_flow_usd": 0.3785031498467506
+   },
+   {
+    "txhash": "0xf767decca8ef0da7e9ec73e9b832c95248fa64ba4b9885ab81537f27cbf09ae2",
+    "block": 44982687,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 296.1582927508189,
+    "atomic": true,
+    "pnl_flow_usd": 0.7785549809937414
+   },
+   {
+    "txhash": "0xfa7a90063c04308c1b9c49e1889056229e3736ac076aaede38ba78fa37d42f73",
+    "block": 44982607,
+    "frm": "0x881d8a7e0e0607ddaf60e8487dda135f5dff6e25",
+    "to": "0x22db89d522c51cf4b5430daea5bf43c16f79d619",
+    "redeemed": 296.1190138238093,
+    "atomic": true,
+    "pnl_flow_usd": 0.44969339012551135
+   }
+  ]
+ }
+]

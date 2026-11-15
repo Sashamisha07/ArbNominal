@@ -1,0 +1,42 @@
+block 26415389 ts 1794685391 supply 186795.58 baseRate 0.001400413150574123 decayed 0.00013707854955096846 hours since lastFeeOp 20.123333333333335 ETH 1832.1339 baseFee gwei 0.140909023 gas$ 0.979
+total unbacked (redeemable) 158753.58
+  ysyBOLD  debt= 132962.87 SP= 19032.81 unbacked= 113930.06 share=71.765% redeemable=True price=1.103530 rprice=1.103530 TCR~1.284 SCR=1.05 shutdown=0 troves=8
+  scrvUSD  debt=      0.00 SP=   102.00 unbacked=      0.00 share=0.000% redeemable=True price=1.109603 rprice=1.109603 TCR~6371741771569127424.000 SCR=1.05 shutdown=0 troves=0
+  sUSDS    debt=  19959.87 SP=  1201.00 unbacked=  18758.87 share=11.816% redeemable=True price=1.116230 rprice=1.116230 TCR~1.288 SCR=1.05 shutdown=0 troves=1
+  sfrxUSD  debt=  19935.38 SP=  1011.00 unbacked=  18924.38 share=11.921% redeemable=True price=1.220261 rprice=1.220261 TCR~1.462 SCR=1.05 shutdown=0 troves=1
+  tBTC     debt=  13945.09 SP=  6804.82 unbacked=   7140.27 share=4.498% redeemable=True price=65040.194568 rprice=65511.402279 TCR~2.513 SCR=1.1 shutdown=0 troves=1
+  WBTC18   debt=      0.00 SP=     1.00 unbacked=      0.00 share=0.000% redeemable=True price=65511.402279 rprice=65521.988922 TCR~2984713785338991104.000 SCR=1.1 shutdown=0 troves=0
+fee schedule (contract getRedemptionRateForRedeemedAmount):
+  x=     1  rate=0.5142%  analytic=0.5142%
+  x=   100  rate=0.5672%  analytic=0.5672%
+  x=   200  rate=0.6208%  analytic=0.6208%
+  x=   300  rate=0.6743%  analytic=0.6743%
+  x=   500  rate=0.7814%  analytic=0.7814%
+  x=  1000  rate=1.0491%  analytic=1.0491%
+  x=  2000  rate=1.5844%  analytic=1.5844%
+  x=  5000  rate=3.1904%  analytic=3.1904%
+  x= 10000  rate=5.8672%  analytic=5.8672%
+  x= 50000  rate=27.2809%  analytic=27.2809%
+buy curves (USD in -> USDaf out, effective USD/USDaf):
+   curve4_USDC [(25, np.float64(0.98904)), (50, np.float64(0.98911)), (100, np.float64(0.98925)), (150, np.float64(0.98938)), (200, np.float64(0.98951)), (300, np.float64(0.98976)), (400, np.float64(0.99)), (600, np.float64(0.99046)), (800, np.float64(0.99088)), (1200, np.float64(0.99164)), (1800, np.float64(0.9926)), (2500, np.float64(0.99353))]
+   v4_USDT [(25, np.float64(0.98989)), (50, np.float64(0.98989)), (100, np.float64(0.98991)), (150, np.float64(0.98993)), (200, np.float64(0.98994)), (300, np.float64(0.98998)), (400, np.float64(0.99001)), (600, np.float64(0.99008)), (800, np.float64(0.99015)), (1200, np.float64(0.99028)), (1800, np.float64(0.99048)), (2500, np.float64(0.99071))]
+   curvefrx_USDT>frxUSD [(25, np.float64(0.9899)), (50, np.float64(0.98993)), (100, np.float64(0.98999)), (150, np.float64(0.99006)), (200, np.float64(0.99012)), (300, np.float64(0.99024)), (400, np.float64(0.99037)), (600, np.float64(0.9906)), (800, np.float64(0.99083)), (1200, np.float64(0.99126)), (1800, np.float64(0.99185)), (2500, np.float64(0.99247))]
+   curvescrv_USDC>crvUSD>scrvUSD [(25, np.float64(0.98917)), (50, np.float64(0.98925)), (100, np.float64(0.9894)), (150, np.float64(0.98955)), (200, np.float64(0.98969)), (300, np.float64(0.98996)), (400, np.float64(0.99022)), (600, np.float64(0.99068)), (800, np.float64(0.9911)), (1200, np.float64(0.99184)), (1800, np.float64(0.99275)), (2500, np.float64(0.99366))]
+unwind unit values (USD per collateral unit) vs redemption price:
+   ysyBOLD [(195.097627, 1.099809, '-0.337%', 'stRedeem>yRedeem>BOLD>curveUSDC'), (1950.976266, 1.099806, '-0.337%', 'stRedeem>yRedeem>BOLD>curveUSDC')]
+   sUSDS [(31.757822, 1.116346, '+0.010%', 'redeem>USDS>LitePSM(tout=0)>USDC'), (317.578223, 1.116346, '+0.010%', 'redeem>USDS>LitePSM(tout=0)>USDC')]
+   sfrxUSD [(29.306678, 1.221097, '+0.068%', 'curve>frxUSD>curveUSDT'), (293.066776, 1.221095, '+0.068%', 'curve>frxUSD>curveUSDT')]
+   tBTC [(0.000206, 65621.7784, '+0.168%', 'curveTBTC/WBTC>v3WBTC/USDT'), (0.00206, 65624.268133, '+0.172%', 'curveTBTC/WBTC>v3WBTC/USDT')]
+OPTIMUM profit $ -0.5024 {"x": 260.0191, "rate": 0.00653, "cost": 257.26325, "value": 257.7402, "split": {"curve4_USDC": 154.08539061614698, "curvescrv_USDC>crvUSD>scrvUSD": 105.93370604860105}, "coll": {"ysyBOLD": 167.99298133694725, "sUSDS": 27.345751645192422, "sfrxUSD": 25.235141175212004, "tBTC": 0.00017735130565857513}, "gas": 0.97936}
+direct verification {'rate_contract': 0.006529076694966558, 'cost_direct': np.float64(257.2623320491963), 'value_direct': 257.7400143809853, 'profit_direct': np.float64(-0.501676168202677), 'routes': {'ysyBOLD': 'stRedeem>yRedeem>BOLD>curveUSDC', 'sUSDS': 'redeem>USDS>LitePSM(tout=0)>USDC', 'sfrxUSD': 'curve>frxUSD>curveUSDT', 'tBTC': 'curveTBTC/WBTC>v3WBTC/USDT'}}
+profit vs x:
+  x=   50 profit=$  -0.817 rate=0.5405% cost=49.46 value=49.62
+  x=  100 profit=$  -0.688 rate=0.5672% cost=98.92 value=99.21
+  x=  200 profit=$  -0.533 rate=0.6208% cost=197.86 value=198.31
+  x=  300 profit=$  -0.511 rate=0.6743% cost=296.84 value=297.31
+  x=  400 profit=$  -0.611 rate=0.7278% cost=395.83 value=396.20
+  x=  600 profit=$  -1.146 rate=0.8349% cost=593.82 value=593.65
+  x=  800 profit=$  -2.129 rate=0.9420% cost=791.83 value=790.68
+  x= 1000 profit=$  -3.557 rate=1.0491% cost=989.86 value=987.28
+  x= 1500 profit=$  -9.063 rate=1.3167% cost=1485.00 value=1476.92
+  x= 2000 profit=$ -17.360 rate=1.5844% cost=1980.26 value=1963.88
