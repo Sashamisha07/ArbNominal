@@ -38,11 +38,15 @@ for p,g in ex.groupby('pool'):
     s=(g.sqrtP.astype(float)/2**96)**2*10.0**(DEC[t0]-DEC[t1])*(1-fee/1e6)
     x=pd.merge_asof(B[['block']],s.rename('v').reset_index(),on='block')
     spot[(t0,t1,p)]=x.v.values
+ROUTE={}
 def best(t0,t1):
-    arr=[v for (a,b,p),v in spot.items() if a==t0 and b==t1]
-    return np.fmax.reduce(arr)
+    keys=[(k,v) for k,v in spot.items() if k[0]==t0 and k[1]==t1]
+    arr=np.vstack([np.nan_to_num(v,nan=-1) for k,v in keys]);i=arr.argmax(0)
+    ROUTE[(t0,t1)]=np.array([k[2] for k,v in keys])[i]
+    out=arr.max(0);return np.where(out<0,np.nan,out)
 E_FXRP=best('FXRP','USDT0')
-E_WFLR=np.fmax(best('WFLR','USDT0'),best('WFLR','FXRP')*E_FXRP)
+wd=best('WFLR','USDT0');wv=best('WFLR','FXRP')*E_FXRP
+E_WFLR=np.fmax(wd,wv);ROUTE['WFLR_via']=np.where(np.nan_to_num(wv,nan=-1)>np.nan_to_num(wd,nan=-1),'via','direct')
 E_sFLR=best('sFLR','WFLR')*E_WFLR
 E_stXRP=best('stXRP','FXRP')*E_FXRP
 # oracle
@@ -64,6 +68,7 @@ B['rate']=rate;B['val_per_cdp']=val;B['cost_per_cdp']=B.px_cdp/(1-0.0005)
 B['margin']=(1-rate)*val-B.cost_per_cdp
 for k in w: B['w_'+k]=w[k]
 for k,v in dict(FXRP=E_FXRP,WFLR=E_WFLR,sFLR=E_sFLR,stXRP=E_stXRP).items(): B['E_'+k]=v
+for k,v in ROUTE.items(): B['route_'+('_'.join(k) if isinstance(k,tuple) else k)]=v
 B['flr']=flr;B['xrp']=xrp;B['ts_est']=ts
 B['is_redemption_block']=B.block.isin(set(ev.block));B['is_cdp_swap_block']=B.block.isin(set(sw.block))
 B['cand']=B.margin>-SLACK

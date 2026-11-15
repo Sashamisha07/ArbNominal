@@ -1,0 +1,134 @@
+{
+ "reacting_same_or_next_block": {
+  "n": 484,
+  "share_of_all_episodes": 0.605,
+  "share_of_all_profit": 0.549613563552747,
+  "first_eoa_share": {
+   "0xb8e6878afc0f419e98a29bbca638065ca6f26f8c": 0.444,
+   "0x5f78b116ecb3160261135b143a7435bd8a7b1eed": 0.339,
+   "0x337849a9c9d9a2c52040a3634ef6b6c3d0f70cc7": 0.058,
+   "0x87ac95e76d8a5559edd64f9cbcc53b539cc6703c": 0.031
+  },
+  "first_contract_share": {
+   "0xe27a60f6410db8bfc40c958ee74e33f12a622836": 0.413,
+   "0xde116cefc1d9c8b91d3cc2ff0b70a6cd7e96947d": 0.329,
+   "0xfb26fb530d0aa990420f9bb0159f6a9cffcdce89": 0.058,
+   "0x3459a306933a32c98534cfd895a39f5910210b6b": 0.043
+  }
+ },
+ "all_captured_first_eoa_share": {
+  "0xb8e6878afc0f419e98a29bbca638065ca6f26f8c": 0.44,
+  "0x5f78b116ecb3160261135b143a7435bd8a7b1eed": 0.306,
+  "0x337849a9c9d9a2c52040a3634ef6b6c3d0f70cc7": 0.055,
+  "0xede234899919c4fdcd07ddae63705f1486799de2": 0.045
+ },
+ "all_captured_first_contract_share": {
+  "0xe27a60f6410db8bfc40c958ee74e33f12a622836": 0.413,
+  "0xde116cefc1d9c8b91d3cc2ff0b70a6cd7e96947d": 0.295,
+  "0xfb26fb530d0aa990420f9bb0159f6a9cffcdce89": 0.055,
+  "0xb7f9ee9a8fde73dc4c0d90df783500309cdac082": 0.045
+ },
+ "captured_profit_by_first_eoa_share": {
+  "0xfcda2bc7fec239bf98fb0f373513f894c2fb6ff8": 0.627,
+  "0xb8e6878afc0f419e98a29bbca638065ca6f26f8c": 0.171,
+  "0xede234899919c4fdcd07ddae63705f1486799de2": 0.079,
+  "0x5f78b116ecb3160261135b143a7435bd8a7b1eed": 0.05,
+  "0x337849a9c9d9a2c52040a3634ef6b6c3d0f70cc7": 0.018
+ },
+ "unclaimed": {
+  "n": 241,
+  "usd": 242.0245833656354,
+  "median": 0.1601169143807157,
+  "share_single_block": 0.7551867219917012,
+  "share_lt_0p25usd": 0.6390041493775933,
+  "share_lt_1usd": 0.8879668049792531,
+  "median_best_x": 400.0,
+  "median_gas": 0.0179050274870848,
+  "median_gross": 0.1784299999999348,
+  "captured_median_usd": 0.1297416858570725,
+  "top5": [
+   {
+    "start_block": 67964451,
+    "n_prof_blocks": 5,
+    "profit_net_usd": 91.97,
+    "best_x_cdp": 8485.28
+   },
+   {
+    "start_block": 68175739,
+    "n_prof_blocks": 2,
+    "profit_net_usd": 17.72,
+    "best_x_cdp": 4000.0
+   },
+   {
+    "start_block": 67956452,
+    "n_prof_blocks": 2,
+    "profit_net_usd": 12.61,
+    "best_x_cdp": 2828.43
+   },
+   {
+    "start_block": 69787167,
+    "n_prof_blocks": 2,
+    "profit_net_usd": 10.51,
+    "best_x_cdp": 5656.85
+   },
+   {
+    "start_block": 68176802,
+    "n_prof_blocks": 1,
+    "profit_net_usd": 9.97,
+    "best_x_cdp": 5656.85
+   }
+  ],
+  "median_blocks_to_next_redemption_after_end": 368.0,
+  "share_next_redemption_within_30_blocks": 0.31950207468879666
+ },
+ "captured_real_flow_net_usd_in_windows": 1290.7774100092001,
+ "captured_model_usd": 1093.9632309901313,
+ "step2_flow_net_by_30d_atomic": {
+  "0": 996.3,
+  "1": 375.9,
+  "2": 389.4
+ },
+ "step2_flow_net_by_30d_all": {
+  "0": 937.6,
+  "1": -83.5,
+  "2": 26.5
+ },
+ "step2_flow_net_by_calendar_month_all": {
+  "2026-08": 450.5,
+  "2026-09": 441.3,
+  "2026-10": 267.7,
+  "2026-11": -279.1
+ },
+ "step2_flow_net_by_calendar_month_atomic": {
+  "2026-08": 450.5,
+  "2026-09": 781.9,
+  "2026-10": 446.4,
+  "2026-11": 82.8
+ },
+ "step2_txs_by_calendar_month": {
+  "2026-08": 79,
+  "2026-09": 4515,
+  "2026-10": 2780,
+  "2026-11": 1554
+ },
+ "episodes_by_calendar_month": {
+  "2026-08": {
+   "n": 58,
+   "usd": 877.8363389586267
+  },
+  "2026-09": {
+   "n": 484,
+   "usd": 335.3968192119114
+  },
+  "2026-10": {
+   "n": 166,
+   "usd": 101.72609647535205
+  },
+  "2026-11": {
+   "n": 92,
+   "usd": 21.028559709876525
+  }
+ },
+ "redemption_tx_in_some_episode_window": 0.1346326164874552,
+ "atomic_tx_not_in_any_window": 7674
+}
